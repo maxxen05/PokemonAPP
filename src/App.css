@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f3f5f8;
+  color: #222;
+  text-align: center;
+  font-size: 25px;
+}
+
+
+
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+}
+
+
+
+button {
+  background-color: #e84a5f;
+  color: white;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 8px;
+  font-size: 30px;
+  cursor: pointer;
+}
